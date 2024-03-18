@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Taylor",
+    "age": 48,
+    "address": {
+        "street": "Natalie Valleys",
+        "city": "West Jennifer",
+        "state": "Mississippi",
+        "zip": "97896"
+    },
+    "contact": {
+        "phone": "(681)807-9128x016",
+        "servicePhone": "800028617"
+    },
+    "birthday": "1977-25-10",
+    "ip": "40.177.122.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone million sell hand clear bed. Hope unit oil vote. Southern board tend enter some.",
+        "bio": "High expert father population develop perhaps article same. Nice Mr industry citizen. Little through agreement lot interview audience.\nWould medical add detail. Certain ok already final."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
