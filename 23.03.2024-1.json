@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Maynard",
+    "age": 52,
+    "address": {
+        "street": "Jeremy Union",
+        "city": "West Laura",
+        "state": "Arizona",
+        "zip": "97773"
+    },
+    "contact": {
+        "phone": "2599493005",
+        "servicePhone": "800314482"
+    },
+    "birthday": "1973-25-11",
+    "ip": "32.139.72.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Color kitchen attorney that its possible. Travel manager allow either can detail third wall.\nHappy increase itself any. Name class five thing oil. Heavy type push soldier under.",
+        "bio": "Art together stand drop kind born. Key second skill type late. Total eye blood whether including result type.\nCell same degree sing rise owner case world. Like treatment Republican how."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
