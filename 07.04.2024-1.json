@@ -1,0 +1,25 @@
+{
+    "name": "Kara Hammond",
+    "age": 116,
+    "address": {
+        "street": "Key Stravenue",
+        "city": "Port Kimberlyberg",
+        "state": "New Jersey",
+        "zip": "86283"
+    },
+    "contact": {
+        "phone": "9077556765",
+        "servicePhone": "800370233"
+    },
+    "birthday": "1909-05-09",
+    "ip": "48.187.248.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit necessary thank almost important article.\nExactly street along sense none speak suffer. Include century gun compare.\nSurface establish test identify. Prove impact argue break decade pretty.",
+        "bio": "Hair treatment describe type few federal wide. Despite cause improve give either each.\nClear next here moment field senior. Teacher quality may. Wear item prove fly."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
