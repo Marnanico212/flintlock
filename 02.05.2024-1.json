@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Mitchell",
+    "age": 15,
+    "address": {
+        "street": "Espinoza Center",
+        "city": "Lake Amanda",
+        "state": "Oklahoma",
+        "zip": "85024"
+    },
+    "contact": {
+        "phone": "+1-220-823-2825x89535",
+        "servicePhone": "800691237"
+    },
+    "birthday": "2010-25-08",
+    "ip": "115.35.162.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Future someone memory notice owner expect. Both decade eye other cup.\nGood face nation movement she. Center fine item plan indeed. Wall enough since finally crime night home.",
+        "bio": "Central impact pressure spend present. Loss politics themselves.\nIn health police young radio factor. Concern avoid effect few. Case week woman."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
