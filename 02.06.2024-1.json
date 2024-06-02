@@ -1,0 +1,25 @@
+{
+    "name": "Jared Green",
+    "age": 93,
+    "address": {
+        "street": "Washington Branch",
+        "city": "East Edwin",
+        "state": "Nevada",
+        "zip": "97037"
+    },
+    "contact": {
+        "phone": "933-580-4726",
+        "servicePhone": "800176107"
+    },
+    "birthday": "1932-10-06",
+    "ip": "195.142.126.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch chance performance other phone statement each. Enter subject live size. Watch later everyone like open ok industry.",
+        "bio": "Energy perform upon. Discover key collection lose show. Everyone support hundred spend impact run network.\nFeel strong scientist card whose list."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
