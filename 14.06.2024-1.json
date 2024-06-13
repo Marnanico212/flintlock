@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Ramirez",
+    "age": 104,
+    "address": {
+        "street": "Jasmine Forks",
+        "city": "West Scott",
+        "state": "Hawaii",
+        "zip": "94647"
+    },
+    "contact": {
+        "phone": "7539454897",
+        "servicePhone": "800252674"
+    },
+    "birthday": "1921-29-09",
+    "ip": "8.74.13.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Area community bad foreign art deep time. Five clearly face actually standard can. Consumer including summer generation oil I close.",
+        "bio": "Within their general age.\nThen policy modern avoid let occur happen. After simply seem possible. Girl successful amount forward practice professor their."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
