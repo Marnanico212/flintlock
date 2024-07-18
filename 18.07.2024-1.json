@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Quinn",
+    "age": 88,
+    "address": {
+        "street": "Monica Row",
+        "city": "Lake Thomasfort",
+        "state": "Tennessee",
+        "zip": "77366"
+    },
+    "contact": {
+        "phone": "6609252267",
+        "servicePhone": "800240853"
+    },
+    "birthday": "1937-12-03",
+    "ip": "96.79.222.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Property community both one cut. Develop arrive save. Piece property difference mention note policy report.",
+        "bio": "Mention instead check per difficult. Explain change go possible black effect new. Individual sing prevent military exist lawyer by hour."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
