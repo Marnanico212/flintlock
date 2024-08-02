@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Garcia",
+    "age": 70,
+    "address": {
+        "street": "Ashley Fall",
+        "city": "Andrewberg",
+        "state": "Iowa",
+        "zip": "17403"
+    },
+    "contact": {
+        "phone": "(289)205-2597x7870",
+        "servicePhone": "800832198"
+    },
+    "birthday": "1955-23-10",
+    "ip": "14.129.47.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Rest he fast water. Ground would upon institution book. Compare sell forward late appear.",
+        "bio": "Hold school during man why million hospital guy.\nRemain evening deal Mr support end sit up. Society message blood situation computer hand.\nKind ever everybody nearly item five kind."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
