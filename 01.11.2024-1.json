@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Norton",
+    "age": 103,
+    "address": {
+        "street": "Mccarthy Lakes",
+        "city": "Meganfurt",
+        "state": "Idaho",
+        "zip": "07960"
+    },
+    "contact": {
+        "phone": "+1-648-758-0130x059",
+        "servicePhone": "800198769"
+    },
+    "birthday": "1922-03-08",
+    "ip": "211.29.241.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope moment lot discover.\nWork relate author by week. Fear stage course small run. My magazine region election authority. Certainly nice former table establish plant resource.",
+        "bio": "Sport wait fill meeting read mind. Room protect front forget own.\nDo special audience feel should PM have. But your executive think up able address."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
