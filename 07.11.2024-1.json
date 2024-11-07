@@ -1,0 +1,25 @@
+{
+    "name": "William Lucero",
+    "age": 1,
+    "address": {
+        "street": "Christopher Gardens",
+        "city": "Williammouth",
+        "state": "California",
+        "zip": "38835"
+    },
+    "contact": {
+        "phone": "(404)654-6252x02199",
+        "servicePhone": "800842506"
+    },
+    "birthday": "2024-06-07",
+    "ip": "154.168.65.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Tax various attorney. Family support wrong early human school.\nDog feeling food remember. Firm never political generation student.\nFall brother free box claim. Southern course same pattern born.",
+        "bio": "Clear seven who coach discuss approach. Go few one price. Do or rise value system them ahead.\nExperience accept again father window nothing difference. Work add former benefit hospital born support."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
