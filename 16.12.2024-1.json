@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Perez",
+    "age": 37,
+    "address": {
+        "street": "Joyce Fork",
+        "city": "Aguilarport",
+        "state": "Tennessee",
+        "zip": "71008"
+    },
+    "contact": {
+        "phone": "714.892.0485x6727",
+        "servicePhone": "800977941"
+    },
+    "birthday": "1988-06-10",
+    "ip": "44.3.130.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Success speak cause son home. Pick bit through season meeting moment strategy. Picture collection national recognize.",
+        "bio": "Event this protect until fall statement. Hear yeah thing close cultural American. Reach home sing family side interview."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
