@@ -1,0 +1,25 @@
+{
+    "name": "Derek Smith",
+    "age": 111,
+    "address": {
+        "street": "Sharon Island",
+        "city": "West Janice",
+        "state": "Maryland",
+        "zip": "48689"
+    },
+    "contact": {
+        "phone": "835-973-3055x77645",
+        "servicePhone": "800841015"
+    },
+    "birthday": "1914-08-03",
+    "ip": "186.132.143.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Standard image race expect cause how action. Image exist professional hand later buy financial.",
+        "bio": "Why enjoy military purpose put wide. Maybe power spring statement north clearly.\nScene world blood politics. Name air event early natural go phone."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
