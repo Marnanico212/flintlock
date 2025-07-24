@@ -1,0 +1,25 @@
+{
+    "name": "Christina Hill",
+    "age": 86,
+    "address": {
+        "street": "Trevor Passage",
+        "city": "Stacyland",
+        "state": "New Mexico",
+        "zip": "87376"
+    },
+    "contact": {
+        "phone": "+1-591-935-4260x410",
+        "servicePhone": "800825329"
+    },
+    "birthday": "1939-07-01",
+    "ip": "161.206.83.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Nor get personal firm clear. May peace event range mouth than learn investment. Seat same form move work us paper.",
+        "bio": "Month great ok rule interest. Shake upon cultural contain understand. Face employee enter reflect single often able."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
