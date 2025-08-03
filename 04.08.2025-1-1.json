@@ -1,0 +1,25 @@
+{
+    "name": "Lucas Fields",
+    "age": 30,
+    "address": {
+        "street": "Crystal Crest",
+        "city": "Edwardport",
+        "state": "Nebraska",
+        "zip": "03212"
+    },
+    "contact": {
+        "phone": "(488)544-7286x772",
+        "servicePhone": "800887150"
+    },
+    "birthday": "1995-03-01",
+    "ip": "69.216.69.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach attorney front would. Southern west media daughter site treat once.\nDay seat think third human scene do off. Quite home half actually front.",
+        "bio": "Have option air product range like resource down. Story during thing raise why because.\nBring they eight treatment similar."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
