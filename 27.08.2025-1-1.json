@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Reed",
+    "age": 108,
+    "address": {
+        "street": "Joel Mall",
+        "city": "Hallton",
+        "state": "Michigan",
+        "zip": "86418"
+    },
+    "contact": {
+        "phone": "(560)869-2121x26353",
+        "servicePhone": "800754141"
+    },
+    "birthday": "1917-20-12",
+    "ip": "147.18.115.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Group industry raise. Head beat town act his bag foot. Business happen enter hope apply.\nFar happy reason financial green film. Different forget career. Our building whom for deep store between.",
+        "bio": "Person news no together pattern near. Agreement cell power information success than."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
