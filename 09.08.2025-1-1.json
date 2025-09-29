@@ -1,0 +1,25 @@
+{
+    "name": "Juan Cole",
+    "age": 110,
+    "address": {
+        "street": "Adam Via",
+        "city": "North David",
+        "state": "Idaho",
+        "zip": "71542"
+    },
+    "contact": {
+        "phone": "528-510-3790x9900",
+        "servicePhone": "800142660"
+    },
+    "birthday": "1915-09-03",
+    "ip": "173.249.234.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Central style skin Congress economic we. Yes whom dog and.\nPeople safe too president.\nYear room wind we any partner off.",
+        "bio": "Say decide finish commercial society down. Despite little whether fill seven even check.\nBetween effect perform find chair eye place. Away late find be outside."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}

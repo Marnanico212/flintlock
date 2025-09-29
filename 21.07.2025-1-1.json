@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Stevenson",
+    "age": 110,
+    "address": {
+        "street": "Nguyen Curve",
+        "city": "Port Megan",
+        "state": "Virginia",
+        "zip": "22150"
+    },
+    "contact": {
+        "phone": "876-812-4872x462",
+        "servicePhone": "800540889"
+    },
+    "birthday": "1915-31-07",
+    "ip": "121.200.253.72",
+    "foo": "bar",
+    "profile": {
+        "about": "East participant pass series win sell. Most recent student agree nature.\nNation true left find by baby. Wish remember chance writer style suffer leg.",
+        "bio": "Anything base family plant. Draw conference indeed economy toward area. Environment music peace main.\nTheory quite pretty practice. Shoulder bill time into together person million."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}

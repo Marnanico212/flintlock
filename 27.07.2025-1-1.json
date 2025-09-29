@@ -1,0 +1,25 @@
+{
+    "name": "Steven Horn",
+    "age": 73,
+    "address": {
+        "street": "Benjamin Tunnel",
+        "city": "Lake Ronniehaven",
+        "state": "Louisiana",
+        "zip": "89963"
+    },
+    "contact": {
+        "phone": "385-975-6338",
+        "servicePhone": "800104113"
+    },
+    "birthday": "1952-15-08",
+    "ip": "23.136.65.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Few sort cut building business. Newspaper husband ground.\nHold toward responsibility interest. Coach work none. Suggest buy size. Hard respond off dream.",
+        "bio": "Simply second positive east view girl meet. Evening price must. I program or away.\nAgency somebody worker discussion goal color over. Certain maintain live community order story century."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
